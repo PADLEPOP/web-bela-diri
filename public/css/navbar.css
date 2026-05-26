@@ -1,0 +1,44 @@
+
+
+.navbar {
+    font-family: 'Lexend Deca';
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf8f8;
+    padding: 1rem;
+    position: fixed; /* Menjadikan navbar tetap di atas */
+    width: 98.5%; /* Memastikan navbar mengisi lebar penuh */
+    top: 0; /* Menempatkan navbar di bagian atas halaman */
+    z-index: 1000; /* Memastikan navbar berada di atas elemen lain */
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-nav li {
+    margin-left: 1rem;
+}
+
+.navbar-nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+}
+
+.navbar-nav a:hover {
+    color: rgb(144, 28, 28);
+}

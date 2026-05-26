@@ -1,0 +1,71 @@
+/* css/syarat.css */
+:root {
+    --main-color: #464edf;
+    --black: #222;
+    --white: #fff;
+    --light-black: #777;
+    --blue: #464edf;
+    --light-bg: #eee;
+    --box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+}
+
+body {
+    font-family: 'Lexend Deca', sans-serif;
+    margin: 0;
+    padding: 20px;
+    font-size: 62%;
+    background-color: var(--light-bg);
+}
+
+h1 {
+    text-align: center;
+    color: var(--main-color);
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+th, td {
+    padding: 20px; /* Meningkatkan ukuran padding */
+    text-align: left;
+}
+
+th {
+    background-color: rgb(209, 86, 86);
+    color: var(--white);
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(218, 44, 44, 0.1);
+}
+
+tr:hover {
+    background-color:rgb(216, 185, 185) ;
+}
+
+/* Hilangkan garis batas */
+td, th {
+    border: none;
+}
+
+/* Scrollbar styles */
+html::-webkit-scrollbar {
+    width: 1rem;
+}
+
+html::-webkit-scrollbar-track {
+    background-color: var(--white);
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: rgb(171, 39, 39);
+}

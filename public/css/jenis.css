@@ -1,0 +1,102 @@
+:root {
+    --main-color: #464edf;
+    --black: #222;
+    --white: #fff;
+    --light-black: #777;
+    --light-white: rgba(255, 255, 255, 0.458);
+    --blue:#464edf;
+    --dark-bg: rgba(0, 0, 0, .7);
+    --light-bg: #eee;
+    --border: .1rem solid var(--black);
+    --box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    --text-shadow: 0 1.5rem 3rem rgba(0, 0, 0, .3);
+}
+
+body {
+    font-family: 'Lexend Deca';
+    margin: 0;
+    padding: 0;
+    font-size: 62%;
+}
+
+html::-webkit-scrollbar {
+    width: 1rem;
+}
+
+html::-webkit-scrollbar-track {
+    background-color: #fff;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: rgb(171, 39, 39);
+}
+
+.heading {
+    background-size: cover !important; /* Memastikan gambar background menutupi elemen tanpa mengubah rasio aspeknya */
+    background-position: center !important;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    display: flex;
+    align-items: center; /* Mengatur seluruh elemen anak agar berada di tengah secara vertikal */
+    justify-content: center; /* Mengatur seluruh elemen anak agar berada di tengah secara horizontal */
+}
+
+.heading h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    color: var(--white);
+    text-shadow: var(--text-shadow);
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    font-size: 40%; /* Memperkecil ukuran font */
+    padding: 5rem 5%;
+}
+
+.about .image img {
+    width: 35rem;
+    max-width: 35rem;
+}
+
+.about .content {
+    flex: 30rem;
+    text-align: center;
+}
+
+.about .content h3 {
+    font-size: 2rem; /* Memperkecil ukuran font */
+    color: var(--black);
+}
+
+.about .content p {
+    font-size: 1rem; /* Memperkecil ukuran font */
+    color: var(--light-black);
+    line-height: 2;
+}
+
+.about .btn {
+    display: inline-block;
+    background: rgb(142, 46, 46);
+    margin-top: 1rem;
+    color: white;
+    font-size: 1rem;
+    padding: 1rem 1rem;
+    cursor: pointer;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-bottom: 5rem;
+    transition: background 0.3s, transform 0.3s; /* Menambahkan efek transisi */
+}
+
+.about .btn:hover {
+    background-color: #222;
+}
+.about .content .jadwal-kelas{
+    font-size: 1rem; /* Memperkecil ukuran font */
+    color: var(--light-black);
+}
+

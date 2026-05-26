@@ -1,0 +1,151 @@
+:root {
+    --main-color: #464edf;
+    --black: #222;
+    --white: #fff;
+    --light-black: #777;
+    --light-white: rgba(255, 255, 255, 0.458);
+    --blue:#464edf;
+    --dark-bg: rgba(0, 0, 0, .7);
+    --light-bg: #eee;
+    --border: .1rem solid var(--black);
+    --box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    --text-shadow: 0 1.5rem 3rem rgba(0, 0, 0, .3);
+}
+
+body {
+    font-family: 'Lexend Deca';
+    margin: 0;
+    padding: 0;
+    font-size: 62%;
+}
+
+html::-webkit-scrollbar {
+    width: 1rem;
+}
+
+html::-webkit-scrollbar-track {
+    background-color: #fff;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: rgb(171, 39, 39);
+}
+.heading {
+    background-size: cover !important; /* Memastikan gambar background menutupi elemen tanpa mengubah rasio aspeknya */
+    background-position: center !important;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    display: flex;
+    align-items: center; /* Mengatur seluruh elemen anak agar berada di tengah secara vertikal */
+    justify-content: center; /* Mengatur seluruh elemen anak agar berada di tengah secara horizontal */
+}
+
+.heading h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    color: var(--white);
+    text-shadow: var(--text-shadow);
+}
+
+
+
+.reviews .heading-title{
+    color: rgb(171, 39, 39);
+    font-size: 30px; /* Menyesuaikan ukuran font untuk h1 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.about {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    font-size: 40%; /* Memperkecil ukuran font */
+    padding: 5rem 10%;
+    
+}
+
+.about .image img {
+    width:35rem;
+    max-width:35rem;
+}
+
+.about .content {
+    flex: 30rem;
+    text-align: center;
+}
+
+.about .content h3 {
+    font-size: 2rem; /* Memperkecil ukuran font */
+    color: var(--black);
+}
+
+.about .content p {
+    font-size: 1rem; /* Memperkecil ukuran font */
+    color: var(--light-black);
+    line-height: 2;
+    padding: 1rem 0;
+}
+
+.about .content .icons-container {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.about .content .icons-container .icons {
+    background: var(--light-bg);
+    padding: 1.5rem;
+    width: 10rem;
+}
+
+.about .content .icons-container .icons i {
+    font-size: 2rem; /* Memperkecil ukuran font */
+    margin-bottom: 1rem;
+    color: rgb(150, 42, 42);
+}
+
+.about .content .icons-container .icons span {
+    font-size: 1rem; /* Memperkecil ukuran font */
+    color: var(--light-black);
+    display: block;
+}
+
+.reviews {
+    background: var(--light-bg);
+    padding: 0.5rem 18%;
+    padding-bottom: 2rem;
+
+    
+}
+
+.reviews .slide {
+    background: var(--white);
+    text-align: center;
+    border-radius: 5rem; /* Memperkecil radius */
+    
+    
+}
+
+.reviews .slide h3 {
+    font-size: 1rem; /* Menyesuaikan ukuran font */
+    color: var(--black);
+}
+
+.reviews .slide span {
+    font-size: 0.8rem; /* Memperkecil ukuran font */
+    color:rgb(171, 39, 39);
+    display: block;
+}
+
+.reviews .slide img {
+    height: 3.5rem; /* Memperkecil ukuran gambar */
+    width: 3.5rem; /* Memperkecil ukuran gambar */
+    border-radius: 50%;
+    margin-top: 1rem; /* Memperkecil margin */
+    margin-bottom: 1rem; /* Memperkecil margin */
+}

@@ -1,0 +1,217 @@
+:root {
+    --main-color: #464edf;
+    --black: #222;
+    --white: #fff;
+    --light-black: #777;
+    --light-white: rgba(255, 255, 255, 0.458);
+    --blue:#464edf;
+    --dark-bg: rgba(0, 0, 0, .7);
+    --light-bg: #eee;
+    --border: .1rem solid var(--black);
+    --box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    --text-shadow: 0 1.5rem 3rem rgba(0, 0, 0, .3);
+}
+body{
+    font-family: 'Lexend Deca';
+    font-size: 62%;
+}
+
+html::-webkit-scrollbar {
+    width: 1rem;
+}
+/* Sesuaikan gaya scrollbar */
+html::-webkit-scrollbar-track {
+    background-color: #fff;
+}
+
+html::-webkit-scrollbar-thumb {
+    
+    background-color: rgb(171, 39, 39);
+}
+.heading {
+    position: relative;
+    background-size: cover !important;
+    background-position: center !important;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+}
+.heading h1{
+    color: #eee;
+}
+.heading::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('../img/gambar6.jpg') no-repeat center center/cover;
+    filter: brightness(50%); /* Menambahkan efek blur pada background */
+    z-index: -2; /* Menempatkan elemen pseudo di belakang teks */
+}
+h1 {
+    color: rgb(128, 16, 16);
+    font-size: 60px; /* Menyesuaikan ukuran font untuk h1 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+p {
+    color: aliceblue;
+    font-size: 20px; /* Menyesuaikan ukuran font untuk p */ 
+}
+.heading-title {
+    padding-top: 4rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    font-size: 3rem;
+    text-transform: uppercase;
+    color: black;
+}
+
+.btn {
+    display: inline-block;
+    background: rgb(142, 46, 46);
+    margin-top: 1rem;
+    color: white;
+    font-size: 10px;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: black;
+}
+
+
+.packages .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)); /* Mengurangi lebar minimal dan maksimal */
+    gap: 1.5rem; /* Mengurangi jarak antar kotak */
+}
+
+.packages .box-container .box {
+    box-shadow: var(--box-shadow);
+    background: var(--light-white);
+    display: flex;
+    border-radius: 10px; /* Ubah angka sesuai dengan tingkat kebulatan yang diinginkan */
+    overflow: hidden;
+    flex-direction: column;
+    transition: transform 0.2s ease-in-out; /* Efek transisi pada hover */
+}
+
+.packages .box-container .box:hover {
+    transform: scale(1.03); /* Efek scaling pada hover */
+}
+
+.packages .box-container .box .image {
+    height: 20rem; /* Mengurangi tinggi gambar */
+    overflow: hidden;
+}
+
+.packages .box-container .box .image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.2s linear; /* Efek transisi pada gambar */
+}
+
+.packages .box-container .box:hover .image img {
+    transform: scale(1.1); /* Scaling gambar saat hover */
+}
+
+.packages .box-container .box .content {
+    padding: 1rem; /* Mengurangi padding konten */
+    text-align: center;
+}
+
+.packages .box-container .box .content h3 {
+    font-size: 1rem; /* Mengurangi ukuran font judul */
+    color: var(--black);
+}
+
+.packages .box-container .box .content p {
+    font-size: 1rem;
+    color: var(--light-black);
+    line-height: 1.5;
+    padding: 1rem 0; /* Mengurangi padding pada paragraf */
+}
+.kelas-container {
+    margin: 0 auto; /* Memastikan kotak berada di tengah secara horizontal */
+    margin-bottom: 20px;
+    padding: 10px;
+    width: 390px; /* Lebar setiap kotak */
+    display: inline-block;
+    border-radius: 8px; /* Memunculkan sudut kotak */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Efek bayangan untuk menonjolkan kotak */
+}
+
+/* Gaya untuk judul kategori kelas */
+.kelas-container h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #f7f6f6; /* Warna teks untuk judul kategori */
+}
+.jadwal-kelas {
+    display: flex;
+    justify-content: center; /* Memastikan jadwal berada di tengah secara horizontal */
+    flex-wrap: wrap;
+    padding-right: 5rem;
+    max-width: 100%; /* Menyesuaikan lebar maksimal */
+}
+
+/* Gaya untuk setiap item jadwal kelas */
+.jadwal-item {
+    width: 100%; /* Lebar div jadwal-item */
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+    box-sizing: border-box;
+    text-align: center; /* Memastikan teks di tengah dalam setiap item */
+}
+
+/* Gaya untuk teks hari */
+.hari {
+    font-weight: bold;
+    color: white; /* Warna teks untuk hari */
+}
+
+/* Gaya untuk teks jam */
+.jam {
+    font-style: italic;
+    color: white; /* Warna teks untuk jam */
+}
+
+.home-offer {
+    text-align: center;
+    margin-bottom: 5rem;
+    margin: 0 auto; /* Memastikan konten di tengah secara horizontal */
+    max-width: 100%; /* Menyesuaikan lebar maksimal */
+}
+
+.home-offer .content {
+    max-width: 70rem;
+    margin: 0 auto; /* Memastikan konten di tengah secara horizontal */
+    text-align: center; /* Memastikan teks di tengah dalam konten */
+}
+
+.home-offer .content h3 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: var(--black);
+}
+
+.home-offer .content p {
+    font-size: 1rem;
+    color: var(--light-black);
+    line-height: 2;
+    padding: 1rem;
+}
